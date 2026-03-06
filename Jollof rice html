@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="eng">
+<head>
+   <meta charser="UTF-8">
+   <title>Jollof Rice Recipe</title>
+      </head>
+      <body>
+       <h1>Jollof Rice</h1>
+        <section>
+          <h2>Ingredients</h2>
+        <ul>
+           <li>3 cups of rice</li>
+          <li>Tomato sauce</li>
+          <li>Fresh Pepper</li>
+          <li>50ml of vegetable oil</li>
+          <li>Curry thyme</li>
+          <li>Salt maggi</li>
+          <li>optional chicken or fish for protein</li>
+        </ul>
+        </section>
+        
+        <section>
+        <h2>instructions</h2>
+      <ol>  
+         <li>Rinse the rice very well and set aside.</li>
+         <li>Heat the oil salt onion and pepper sause.</li>
+         <li>Add rice and water cook until its done.</li>
+         <li>Cut some carrots green pepper yellow pepper and add some green beans and sweet corn.</li>
+         <li>After the rice is ready hear the oil and add the other ingredients listed above.</li>
+         <li>Then fry the ingredients until its ready.</li>
+         <li>Mix with vegetable and protein.</li>
+         <li>Your sweet hot jollof rice is ready to be served.</li>
+      </ol>
+      </section>
+      <section>
+      <h3>Extra tips</h3>
+        <p>For extra flavour, fry the rice slightly before boiling or add a smoked pepper for heat.</p>
+        </section>
+      <img src="Your jollof rice-image.jpg" alt="A plate of Nigeria Jollof Rice">
+      </body>
+      </html>
+      
+        
+        
+        
+        
+        
+        
